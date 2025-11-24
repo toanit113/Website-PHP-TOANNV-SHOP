@@ -1,0 +1,186 @@
+/* ========================================= */
+/* --- index_styles.css --- */
+/* Chứa toàn bộ CSS riêng cho trang index.php */
+/* ========================================= */
+
+/* Định nghĩa biến màu sắc (Có thể đặt trong style.css chung) */
+:root {
+    --primary-color: #e5a0a0; /* Màu đỏ chủ đạo */
+    --secondary-color: #007bff; /* Màu xanh phụ */
+    --bg-dark: #1a1a1a;
+    --bg-card: #1e1e1e;
+    --text-light: #ccc;
+    --price-color-latest: var(--primary-color);
+    --price-color-bestseller: #4CAF50; /* Màu xanh lá cho Best Seller */
+}
+
+/* --- Layout Chung --- */
+.breadcrumb a { 
+    color: var(--primary-color); 
+    text-decoration: none;
+    padding: 10px 0;
+    display: inline-block;
+}
+
+.main-layout { 
+    display: flex; 
+    gap: 30px; 
+    margin-top: 20px; 
+}
+
+.main-content-area { 
+    flex-grow: 1; 
+}
+
+.separator {
+    border-top: 1px solid #333; 
+    margin: 40px 0;
+}
+
+.no-data, .no-category {
+    text-align: center; 
+    width: 100%; 
+    color: #999;
+    font-size: 0.9em;
+    padding: 20px;
+}
+
+/* --- Sidebar --- */
+.sidebar-menu { 
+    width: 250px; 
+    flex-shrink: 0; 
+    background: var(--bg-card); 
+    padding: 20px; 
+    border-radius: 8px; 
+    height: fit-content;
+}
+.sidebar-menu h3 { 
+    color: white; 
+    border-bottom: 2px solid #333; 
+    padding-bottom: 10px; 
+    margin-bottom: 15px; 
+}
+.sidebar-menu a { 
+    display: block; 
+    padding: 10px 0; 
+    color: var(--text-light); 
+    text-decoration: none;
+    border-bottom: 1px dashed #333;
+    transition: color 0.2s;
+}
+.sidebar-menu a:hover { 
+    color: var(--primary-color); 
+}
+
+/* --- Tiêu đề Section --- */
+.section-title { 
+    color: white; 
+    padding-bottom: 10px; 
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+.section-title.bestseller { 
+    border-bottom: 2px solid var(--secondary-color); 
+}
+.section-title.latest { 
+    border-bottom: 2px solid var(--primary-color); 
+}
+
+/* --- Danh sách Sản phẩm (Product List) --- */
+.product-list { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: flex-start; 
+}
+.product-card {
+    width: calc(25% - 15px); /* 4 sản phẩm/hàng với 20px gap */
+    background-color: var(--bg-card);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s;
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between;
+}
+.product-card:hover { 
+    transform: translateY(-5px); 
+}
+.product-card img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    margin-bottom: 10px; 
+    border-radius: 4px;
+}
+.product-card h3 { 
+    color: white; 
+    font-size: 1.1em; 
+    height: 40px; 
+    overflow: hidden; 
+    margin-bottom: 10px;
+}
+.product-price { 
+    font-weight: bold; 
+    font-size: 1.2em; 
+    margin: 10px 0; 
+}
+
+/* Màu giá riêng */
+.bestseller-price { 
+    color: var(--price-color-bestseller); 
+}
+.latest-price { 
+    color: var(--price-color-latest); 
+}
+
+/* Button chi tiết */
+.product-card .btn-detail {
+    display: block;
+    background-color: var(--secondary-color); 
+    color: white; 
+    padding: 8px; 
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: auto; /* Đẩy nút xuống đáy */
+    width: 100%;
+}
+.product-card .btn-detail:hover { 
+    background-color: #0056b3; 
+}
+
+/* --- Swiper (Slider Banner) --- */
+.hero-section {
+    margin-bottom: 30px;
+}
+.swiper {
+    width: 100%;
+    height: 350px; 
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* Tùy chỉnh mũi tên điều hướng */
+.swiper-button-next, .swiper-button-prev {
+    color: white !important;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+.swiper-button-next:hover, .swiper-button-prev:hover {
+    background-color: var(--primary-color);
+}
+/* Tùy chỉnh chấm điều hướng */
+.swiper-pagination-bullet-active {
+    background: var(--primary-color) !important;
+}

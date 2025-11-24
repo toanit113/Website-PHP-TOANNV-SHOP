@@ -1,0 +1,211 @@
+/* ========================================= */
+/* --- content_pages.css --- */
+/* Styles cho các trang tĩnh (About, Guide, Policy, Terms, Contact) */
+/* ========================================= */
+
+.content-page {
+    padding: 30px 0;
+}
+
+.content-title {
+    color: #ff4d4d;
+    font-size: 2.5em;
+    border-bottom: 3px solid #ffc107;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.content-page section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.content-page h2 {
+    color: #fff;
+    font-size: 1.8em;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.content-page p, .content-page ul, .content-page ol {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.content-page ul, .content-page ol {
+    padding-left: 20px;
+}
+
+.content-page ul li, .content-page ol li {
+    margin-bottom: 8px;
+}
+
+.note {
+    font-style: italic;
+    color: #ffc107;
+    padding: 10px;
+    background-color: #333;
+    border-left: 4px solid #ffc107;
+    border-radius: 4px;
+}
+
+/* --- Section Giới Thiệu (About) --- */
+.value-points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+.value-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 6px;
+    border-top: 5px solid #ff4d4d;
+}
+.value-card h3 {
+    color: #ff4d4d;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+/* --- Section Thanh Toán (Payment Guide) --- */
+.method-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.method-card {
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 6px;
+}
+.method-card h3 {
+    color: #ffc107;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+.bank-details {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+.bank-details p {
+    margin: 5px 0;
+}
+
+/* --- Section Bảo Hành (Warranty) --- */
+.condition-points {
+    margin-top: 20px;
+}
+.condition-item {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+.condition-item i {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+.condition-item.success {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4CAF50;
+}
+.condition-item.danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+}
+
+/* --- Section Liên Hệ (Contact) --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+}
+.contact-info {
+    /* Đảm bảo khung thông tin có màu nền đồng nhất */
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #2a2a2a;
+}
+.contact-info h2 {
+    color: #ff4d4d;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+.info-item i {
+    color: #ffc107;
+    margin-right: 15px;
+    font-size: 1.2em;
+    padding-top: 3px;
+}
+.info-item p {
+    margin: 0;
+}
+
+.contact-form-area label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ccc;
+}
+.contact-form-area input[type="text"],
+.contact-form-area input[type="email"],
+.contact-form-area textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    background-color: #1a1a1a;
+    color: #fff;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+.contact-form-area textarea {
+    resize: vertical;
+}
+.btn-submit-contact {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+.btn-submit-contact:hover {
+    background-color: #e60000;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-info {
+        order: -1;
+    }
+}
+@media (max-width: 768px) {
+    .content-title {
+        font-size: 2em;
+    }
+}
